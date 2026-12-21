@@ -3,487 +3,448 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Opción Jurídica — Despacho de Abogados | Hidalgo del Parral, Chihuahua</title>
-<meta name="description" content="Despacho de Abogados Opción Jurídica. Más de 10 años en Derecho Familiar, Civil, Mercantil, Laboral y Penal. Lic. Marco Antonio Huerta Soto. Hidalgo del Parral, Chihuahua.">
+<title>Opción Jurídica — Abogado en Hidalgo del Parral, Chihuahua</title>
+<meta name="description" content="Lic. Marco Antonio Huerta Soto, abogado en Hidalgo del Parral. Divorcios, pensión alimenticia, despidos, cobro de pagarés, herencias y defensa penal. Más de 10 años. Tel. (627) 111 8692.">
 <meta name="author" content="Despacho de Abogados Opción Jurídica">
+<meta name="theme-color" content="#1e1738">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Opción Jurídica, tu Mejor Opción">
-<meta property="og:description" content="Ser justo no es una virtud ni una opción común.">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Opción Jurídica, tu mejor opción">
+<meta property="og:description" content="Ser justo no es una virtud ni una opción común. Despacho de abogados en Hidalgo del Parral, Chihuahua.">
 <meta property="og:image" content="img/og-portada.jpg">
 <link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=7">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=23">
 
-<!-- Motor de animación: GSAP + ScrollTrigger · Scroll suave: Lenis
-     (si no cargan, entra el motor nativo de respaldo en script.js) -->
-<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Despacho de Abogados Opción Jurídica",
+  "slogan": "Opción Jurídica, tu mejor opción",
+  "logo": "img/logo.png",
+  "image": "img/og-portada.jpg",
+  "founder": { "@type": "Person", "name": "Lic. Marco Antonio Huerta Soto", "jobTitle": "Licenciado en Derecho" },
+  "areaServed": "Chihuahua, México",
+  "address": { "@type": "PostalAddress", "addressLocality": "Hidalgo del Parral", "addressRegion": "Chihuahua", "addressCountry": "MX" },
+  "telephone": "+526271118692",
+  "email": "contacto@opcionjuridica.mx",
+  "knowsAbout": ["Derecho Familiar", "Derecho Civil", "Derecho Mercantil", "Derecho Laboral", "Derecho Penal", "Amparo"]
+}
+</script>
 </head>
 <body>
 
-<!-- ░░ CORTINA DE ENTRADA ░░ -->
-<div class="curtain" id="curtain">
-  <div class="curtain__in">
-    <svg class="curtain__mark" viewBox="0 0 64 64" aria-hidden="true">
-      <path d="M32 8v44M19 52h26M12 21h40M32 14a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>
-      <path d="M12 21 5 38h14L12 21zM52 21l-7 17h14l-7-17z"/>
-    </svg>
-    <span class="curtain__txt">Opción Jurídica</span>
-  </div>
-</div>
+<a class="skip" href="#contenido">Saltar al contenido</a>
 
-<!-- ░░ PROGRESO ░░ -->
-<div class="progress"><i id="progress"></i></div>
+<!-- Filtro de tinta para el sello: le da el borde irregular de un sello de goma -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="tinta">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="ruido"/>
+    <feDisplacementMap in="SourceGraphic" in2="ruido" scale="2.4"/>
+  </filter>
+</svg>
 
-<!-- ░░ NAV ░░ -->
-<header class="nav nav--light" id="nav">
+<header class="nav">
   <a href="#inicio" class="brand">
-    <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
-      <path d="M32 8v44M19 52h26M12 21h40M32 14a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>
-      <path d="M12 21 5 38h14L12 21zM52 21l-7 17h14l-7-17z"/>
-    </svg>
-    <span>Opción Jurídica</span>
+    <img src="img/logo-papel.png" alt="Opción Jurídica" width="480" height="442">
   </a>
-  <span class="nav__chapter" id="chapter"></span>
-  <button class="nav__menu" id="burger" aria-label="Menú"><i></i><i></i></button>
+  <nav class="nav__links" aria-label="Secciones">
+    <a href="#servicios">Servicios</a>
+    <a href="#abogado">El abogado</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="nav__tel" href="tel:+526271118692"><span class="nav__tel-txt">(627) 111 8692</span><span class="nav__tel-corto">Llamar</span></a>
+  <a class="btn btn--sm" href="https://wa.me/526271118692" data-wa>WhatsApp</a>
 </header>
 
-<!-- ░░ MENÚ OVERLAY ░░ -->
-<nav class="overlay" id="overlay">
-  <ul>
-    <li><a href="#firma"><em>I</em> La trayectoria</a></li>
-    <li><a href="#creencia"><em>II</em> La convicción</a></li>
-    <li><a href="#servicios"><em>III</em> Lo que hacemos</a></li>
-    <li><a href="#valores"><em>IV</em> Lo que somos</a></li>
-    <li><a href="#abogado"><em>V</em> Quién te representa</a></li>
-    <li><a href="#contacto"><em>VI</em> El primer paso</a></li>
-  </ul>
-  <div class="overlay__foot" id="ovFoot">
-    <p>Hidalgo del Parral, Chihuahua<br>Atención con cita previa</p>
-    <p><a href="tel:+52TELEFONO">(627) 000 0000</a><br><a href="mailto:contacto@opcionjuridica.mx">contacto@opcionjuridica.mx</a></p>
+<main id="contenido">
+
+<!-- ═══════════ PORTADA ═══════════ -->
+<section class="hero" id="inicio">
+  <div class="hero__escena">
+    <div class="hero__palabra">
+      <p class="gigante" aria-hidden="true">
+      <span class="gl"><span class="g" style="--i:0"><span class="gi">O</span></span><span class="g" style="--i:1"><span class="gi">P</span></span><span class="g" style="--i:2"><span class="gi">C</span></span><span class="g" style="--i:3"><span class="gi">I</span></span><span class="g" style="--i:4"><span class="gi">Ó</span></span><span class="g" style="--i:5"><span class="gi">N</span></span></span>
+      <span class="gl"><span class="g" style="--i:6"><span class="gi">J</span></span><span class="g" style="--i:7"><span class="gi">U</span></span><span class="g" style="--i:8"><span class="gi">R</span></span><span class="g" style="--i:9"><span class="gi">Í</span></span><span class="g" style="--i:10"><span class="gi">D</span></span><span class="g" style="--i:11"><span class="gi">I</span></span><span class="g" style="--i:12"><span class="gi">C</span></span><span class="g" style="--i:13"><span class="gi">A</span></span></span>
+    </p>
+    </div>
+    <svg class="sello" viewBox="0 0 200 200" role="img" aria-label="Sello: Opción Jurídica, Hidalgo del Parral, más de 10 años">
+      <defs>
+        <path id="arco" d="M100 100m-73 0a73 73 0 1 1 146 0a73 73 0 1 1-146 0"/>
+      </defs>
+      <g filter="url(#tinta)">
+        <circle cx="100" cy="100" r="95" class="sello__aro"/>
+        <circle cx="100" cy="100" r="89" class="sello__aro sello__aro--fino"/>
+        <circle cx="100" cy="100" r="55" class="sello__aro sello__aro--fino"/>
+        <text class="sello__arco"><textPath href="#arco" textLength="452" lengthAdjust="spacing">OPCIÓN JURÍDICA ✦ HIDALGO DEL PARRAL, CHIH. ✦</textPath></text>
+        <text x="100" y="92" class="sello__chico">MÁS DE</text>
+        <text x="100" y="121" class="sello__grande">10 AÑOS</text>
+      </g>
+    </svg>
+    <img class="hero__temis" src="img/temis.svg" alt="" aria-hidden="true">
   </div>
-</nav>
 
-<!-- ░░ GUÍA DE CAPÍTULOS ░░ -->
-<nav class="rail" id="rail" aria-label="Capítulos">
-  <a href="#firma"   data-rail="firma"><i></i><em>I</em><span>La trayectoria</span></a>
-  <a href="#creencia" data-rail="creencia"><i></i><em>II</em><span>La convicción</span></a>
-  <a href="#servicios" data-rail="servicios"><i></i><em>III</em><span>Lo que hacemos</span></a>
-  <a href="#valores" data-rail="valores"><i></i><em>IV</em><span>Lo que somos</span></a>
-  <a href="#abogado" data-rail="abogado"><i></i><em>V</em><span>Quién te representa</span></a>
-  <a href="#contacto" data-rail="contacto"><i></i><em>VI</em><span>El primer paso</span></a>
-</nav>
-
-<main>
-
-<!-- ═══════════ APERTURA ═══════════ -->
-<section class="hero" id="inicio" data-chapter="" data-nav="dark">
-  <div class="hero__glow"></div>
-  <div class="hero__in">
-    <p class="hero__kicker" data-anim="fade" data-d="1.2">Hidalgo del Parral, Chihuahua</p>
-    <h1 class="hero__title">
-      <span class="ln"><i>Opción Jurídica,</i></span>
-      <span class="ln"><i>tu <em>Mejor</em> Opción</i></span>
-    </h1>
-    <p class="hero__quote" data-anim="fade" data-d="1.4">“Ser justo no es una virtud ni una opción común”</p>
-  </div>
-  <div class="hero__base">
-    <span data-anim="fade" data-d="1.7">Despacho de Abogados · desde hace más de 10 años</span>
-    <span class="hero__scroll" data-anim="fade" data-d="1.9">Desliza <i></i></span>
+  <div class="hero__pie">
+    <div class="hero__texto">
+      <p class="hero__quien">Lic. Marco Antonio Huerta Soto, abogado en Hidalgo del Parral</p>
+      <h1 class="hero__title">Ser justo no es una virtud ni una opción común.</h1>
+    </div>
+    <div class="hero__texto2">
+      <p class="hero__lead">Te asesoramos antes del conflicto y te representamos dentro de él, en materia familiar, civil, mercantil, laboral y penal. Más de diez años de ejercicio.</p>
+      <div class="hero__acciones">
+        <a class="btn" href="https://wa.me/526271118692" data-wa>Escríbenos por WhatsApp</a>
+        <a class="link" href="tel:+526271118692">Llamar al (627) 111 8692</a>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- ═══════════ I · LA TRAYECTORIA ═══════════ -->
-<section class="chapter" id="firma" data-chapter="I · La trayectoria" data-nav="light">
-  <div class="chapter__mark" data-anim="up">
-    <span class="rom">I</span>
-    <span class="rom__label">La trayectoria</span>
-  </div>
-
-  <div class="stage">
-    <p class="stage__line" data-anim="split">Por más de diez años nuestro despacho se ha dedicado a buscar la impartición de la justicia.</p>
-  </div>
-
-  <div class="stage stage--right">
-    <p class="stage__line stage__line--sm" data-anim="split">Logrando que nuestros representados se sientan plenos y satisfechos con las resoluciones que obtienen, por nuestro medio, de los juzgadores.</p>
-  </div>
-
-  <div class="counters">
-    <div data-anim="up"><b class="num" data-to="10">0</b><span>Años de trayectoria</span></div>
-    <div data-anim="up" data-d=".1"><b class="num" data-to="5">0</b><span>Ramas del derecho</span></div>
-    <div data-anim="up" data-d=".2"><b class="num" data-to="2">0</b><span>Cédulas profesionales</span></div>
-    <div data-anim="up" data-d=".3"><b>∞</b><span>Confidencialidad</span></div>
-  </div>
-
-  <div class="stage stage--center">
-    <p class="stage__line stage__line--sm" data-anim="split">El Derecho Familiar, Mercantil, Civil, Laboral y Penal nos ha dado la satisfacción de servir, dejando en ellos y en nosotros mismos un agradable sabor de boca.</p>
+<!-- ═══════════ I · QUÉ TE ESTÁ PASANDO ═══════════ -->
+<section class="doc" id="casos">
+  <div class="doc__margen"><span class="rom">I</span></div>
+  <div class="doc__cuerpo">
+    <h2>¿Qué te está pasando?</h2>
+    <p class="intro">Elige lo que más se parezca a tu situación y escríbenos. Del nombre legal nos encargamos nosotros.</p>
+    <ul class="casos">
+      <li><a href="https://wa.me/526271118692" data-wa="Me quiero divorciar, o mi pareja me pidió el divorcio."><span class="caso__txt">Me quiero divorciar, o mi pareja me pidió el divorcio.</span><span class="caso__mat">Familiar</span></a></li>
+      <li><a href="https://wa.me/526271118692" data-wa="El papá o la mamá de mis hijos no paga la pensión."><span class="caso__txt">El papá o la mamá de mis hijos no paga la pensión.</span><span class="caso__mat">Familiar</span></a></li>
+      <li><a href="https://wa.me/526271118692" data-wa="Me despidieron sin pagarme lo que me toca."><span class="caso__txt">Me despidieron sin pagarme lo que me toca.</span><span class="caso__mat">Laboral</span></a></li>
+      <li><a href="https://wa.me/526271118692" data-wa="Me deben dinero y tengo un pagaré firmado."><span class="caso__txt">Me deben dinero y tengo un pagaré firmado.</span><span class="caso__mat">Mercantil</span></a></li>
+      <li><a href="https://wa.me/526271118692" data-wa="Detuvieron a un familiar, o me están investigando."><span class="caso__txt">Detuvieron a un familiar, o me están investigando.</span><span class="caso__mat">Penal</span></a></li>
+      <li><a href="https://wa.me/526271118692" data-wa="Me llegó un citatorio o una demanda."><span class="caso__txt">Me llegó un citatorio o una demanda.</span><span class="caso__mat">Cualquier materia</span></a></li>
+    </ul>
   </div>
 </section>
 
-<!-- ─── INTERLUDIO · de la trayectoria a la convicción ─── -->
-<section class="inter" data-chapter="" data-nav="light">
-  <p class="inter__k" data-anim="fade">Interludio</p>
-  <p class="inter__t" data-anim="split">Pero los años, solos, no bastan. Lo que sostiene a un despacho es aquello en lo que cree.</p>
-</section>
+<!-- ═══════════ II · SERVICIOS ═══════════ -->
+<section class="doc" id="servicios">
+  <div class="doc__margen"><span class="rom">II</span></div>
+  <div class="doc__cuerpo">
+    <h2>Lo que hacemos</h2>
+    <p class="intro">Cinco materias del derecho. Busca la tuya; si tu trámite no aparece, pregúntanos.</p>
 
-<!-- ═══════════ MOMENTO 1 · LA IMAGEN SE APODERA ═══════════ -->
-<section class="focus" id="focus1" data-chapter="La filosofía" data-nav="dark">
-  <div class="focus__sticky">
-    <figure class="focus__frame">
-      <img src="img/filosofia.jpg" alt="Opción Jurídica" onerror="this.closest('.focus__frame').classList.add('is-empty')">
-    </figure>
-    <div class="focus__over">
-      <p class="focus__eyebrow">Filosofía</p>
-      <p class="focus__quote">Que cada representado deje al amparo de nuestra profesión su asunto, sabiendo que nosotros nos encargaremos de solicitar la justicia que le merece.</p>
-      <ul class="focus__meta">
-        <li><span>Materias</span><b>Familiar · Civil · Mercantil · Laboral · Penal</b></li>
-        <li><span>Trayectoria</span><b>Más de 10 años</b></li>
+    <article class="materia">
+      <span class="materia__num" aria-hidden="true" data-px="-.1">01</span>
+      <header class="materia__cab">
+        <h3 data-slide><small>Derecho</small>Familiar</h3>
+        <p>Familia, hijos, patrimonio y estado civil.</p>
+        <a class="link" href="https://wa.me/526271118692" data-wa="Tengo un asunto de Derecho Familiar.">Consultar un asunto familiar</a>
+      </header>
+      <ul class="servicios">
+        <li><b>Divorcios</b> por consentimiento mutuo, necesario o incausado</li>
+        <li><b>Pensión alimenticia:</b> reclamo, aumento o reducción</li>
+        <li><b>Guarda, custodia</b> y convivencia con los hijos</li>
+        <li><b>Adopción,</b> trámite completo</li>
+        <li><b>Juicios sucesorios</b> testamentarios e intestamentarios</li>
       </ul>
+    </article>
+
+    <article class="materia">
+      <span class="materia__num" aria-hidden="true" data-px="-.1">02</span>
+      <header class="materia__cab">
+        <h3 data-slide><small>Derecho</small>Civil</h3>
+        <p>Bienes, contratos y propiedad.</p>
+        <a class="link" href="https://wa.me/526271118692" data-wa="Tengo un asunto de Derecho Civil.">Consultar un asunto civil</a>
+      </header>
+      <ul class="servicios">
+        <li><b>Contratos y arrendamiento:</b> incumplimientos y desocupación</li>
+        <li><b>Prescripción adquisitiva</b> (usucapión) de inmuebles</li>
+        <li><b>Reivindicación, interdictos,</b> apeo y deslinde de predios</li>
+        <li><b>Extinción de dominio:</b> defensa del propietario</li>
+      </ul>
+    </article>
+
+    <article class="materia">
+      <span class="materia__num" aria-hidden="true" data-px="-.1">03</span>
+      <header class="materia__cab">
+        <h3 data-slide><small>Derecho</small>Mercantil</h3>
+        <p>Comercio, adeudos y títulos de crédito.</p>
+        <a class="link" href="https://wa.me/526271118692" data-wa="Tengo un asunto de Derecho Mercantil.">Consultar un asunto mercantil</a>
+      </header>
+      <ul class="servicios">
+        <li><b>Juicios ordinarios y ejecutivos</b> mercantiles</li>
+        <li><b>Cobro de pagarés</b> y adeudos documentados</li>
+        <li><b>Contratos mercantiles:</b> elaboración y revisión</li>
+      </ul>
+    </article>
+
+    <article class="materia">
+      <span class="materia__num" aria-hidden="true" data-px="-.1">04</span>
+      <header class="materia__cab">
+        <h3 data-slide><small>Derecho</small>Laboral</h3>
+        <p>Derechos del trabajo, despidos e indemnizaciones.</p>
+        <a class="link" href="https://wa.me/526271118692" data-wa="Tengo un asunto de Derecho Laboral.">Consultar un asunto laboral</a>
+      </header>
+      <ul class="servicios">
+        <li><b>Despido injustificado:</b> reinstalación o indemnización</li>
+        <li><b>Riesgo de trabajo</b> y prestaciones no pagadas</li>
+        <li><b>Asesoría patronal:</b> contratos y obligaciones</li>
+      </ul>
+    </article>
+
+    <article class="materia">
+      <span class="materia__num" aria-hidden="true" data-px="-.1">05</span>
+      <header class="materia__cab">
+        <h3 data-slide><small>Derecho</small>Penal</h3>
+        <p>Y amparo. Tu libertad y tus garantías.</p>
+        <a class="link" href="https://wa.me/526271118692" data-wa="Tengo un asunto penal o de amparo.">Consultar un asunto penal</a>
+      </header>
+      <ul class="servicios">
+        <li><b>Defensa penal</b> en carpeta de investigación y juicio oral</li>
+        <li><b>Amparo</b> indirecto y directo ante la justicia federal</li>
+        <li><b>Asesoría a víctimas:</b> representación y coadyuvancia</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ═══════════ III · CÓMO TRABAJAMOS ═══════════ -->
+<section class="doc" id="como">
+  <div class="doc__margen"><span class="rom">III</span></div>
+  <div class="doc__cuerpo">
+    <h2>Cómo trabajamos</h2>
+    <p class="intro">Para que sepas qué sigue desde el primer mensaje.</p>
+    <ol class="pasos">
+      <li><span class="pasos__n">1</span><h3>Nos cuentas tu caso</h3><p>Por WhatsApp, teléfono o en persona, previa cita.</p></li>
+      <li><span class="pasos__n">2</span><h3>Revisamos tus papeles</h3><p>Estudiamos tus documentos y te explicamos tus opciones en palabras claras.</p></li>
+      <li><span class="pasos__n">3</span><h3>Acordamos antes de empezar</h3><p>Qué vamos a hacer, cómo y cuánto cuesta. Nada se mueve sin que lo sepas.</p></li>
+      <li><span class="pasos__n">4</span><h3>Te representamos</h3><p>Llevamos tu asunto ante el juzgado y te informamos de cada avance.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ═══════════ IV · QUIÉN TE REPRESENTA ═══════════ -->
+<section class="rep" id="abogado">
+  <div class="rep__in">
+    <figure class="rep__foto">
+      <div class="rep__disco" aria-hidden="true"></div>
+      <div class="rep__arte">
+        <img src="img/licenciado.webp" alt="Lic. Marco Antonio Huerta Soto, de traje" width="1200" height="2063" loading="lazy">
+      </div>
+      <span class="rep__chip" aria-hidden="true"><b>+10</b><i>años</i></span>
+    </figure>
+
+    <div class="rep__cuerpo">
+      <span class="rom rom--claro">IV</span>
+      <h2>Quién te representa</h2>
+      <p class="rep__nombre">Lic. Marco Antonio Huerta Soto</p>
+      <p class="rep__lead">Más de diez años buscando justicia para quienes nos confían su asunto. La misma persona te asesora antes del conflicto y te representa dentro de él.</p>
+
+      <dl class="datos datos--claro">
+        <div><dt>+10</dt><dd>años de ejercicio</dd></div>
+        <div><dt>5</dt><dd>materias del derecho</dd></div>
+        <div><dt>2</dt><dd>cédulas profesionales</dd></div>
+      </dl>
+
+      <dl class="cedulas">
+        <div><dt>Cédula profesional estatal</dt><dd>14 136 SS SCS II</dd></div>
+        <div><dt>Cédula profesional federal</dt><dd>10111636</dd></div>
+      </dl>
+      <p class="rep__verifica">Puedes verificar la cédula federal en el <a href="https://www.cedulaprofesional.sep.gob.mx/" target="_blank" rel="noopener">Registro Nacional de Profesionistas de la SEP</a>.</p>
     </div>
-  </div>
-</section>
 
-<!-- ═══════════ II · LA CONVICCIÓN ═══════════ -->
-<section class="chapter chapter--dark" id="creencia" data-chapter="II · La convicción" data-nav="dark">
-  <div class="chapter__mark" data-anim="up">
-    <span class="rom">II</span>
-    <span class="rom__label">La convicción</span>
-  </div>
-
-  <p class="creed__intro" data-anim="split">Tres declaraciones sostienen cada asunto que aceptamos.</p>
-
-  <div class="creed">
-    <article class="creed__card" style="--i:0">
-      <span class="creed__n">01</span>
-      <h2>Misión</h2>
-      <p>Ser la opción puntual y correcta para la solución de conflictos legales de quienes buscan nuestra representación en los Tribunales de Justicia, como un equipo de profesionales del Derecho comprometidos con la formación constante y continua.</p>
-      <span class="creed__foot">Lo que hacemos</span>
-    </article>
-    <article class="creed__card" style="--i:1">
-      <span class="creed__n">02</span>
-      <h2>Visión</h2>
-      <p>Ser el despacho con mayor confiabilidad y eficacia en la obtención de justicia, ofreciendo representación legal profesional a quienes nos brindan su confianza: ser <em>La Opción Jurídica</em> por excelencia.</p>
-      <span class="creed__foot">Hacia dónde vamos</span>
-    </article>
-    <article class="creed__card" style="--i:2">
-      <span class="creed__n">03</span>
-      <h2>Filosofía</h2>
-      <p>Confianza derivada de la experiencia y un carácter firme, humanista e individual, con la intención de hacer nuestra la situación por la que atraviesan nuestros representados.</p>
-      <span class="creed__foot">Cómo lo hacemos</span>
-    </article>
-  </div>
-</section>
-
-<!-- ─── INTERLUDIO · de la convicción a los servicios ─── -->
-<section class="inter inter--dark" data-chapter="" data-nav="dark">
-  <p class="inter__k" data-anim="fade">Interludio</p>
-  <p class="inter__t" data-anim="split">Creer es el principio. Lo que sigue es hacerlo: expediente por expediente.</p>
-</section>
-
-<!-- ═══════════ III · SERVICIOS ═══════════ -->
-<section class="svc" id="servicios" data-chapter="III · Lo que hacemos" data-nav="light">
-
-  <div class="svc__intro">
-    <div class="chapter__mark" data-anim="up">
-      <span class="rom">III</span>
-      <span class="rom__label">Lo que hacemos</span>
-    </div>
-    <h2 class="svc__title" data-anim="split">Cinco ramas del derecho. Un solo compromiso.</h2>
-  </div>
-
-  <div class="svc__story" id="svcStory">
-    <aside class="svc__pin">
-      <div class="svc__pinbox">
-        <span class="svc__count"><b id="svcNum">01</b> / 05</span>
-        <h3 class="svc__area" id="svcArea">Derecho Familiar</h3>
-        <p class="svc__desc" id="svcDesc">La materia más humana: familia, hijos, patrimonio y estado civil.</p>
-        <ul class="svc__dots" id="svcDots">
-          <li class="is-on"></li><li></li><li></li><li></li><li></li>
+    <div class="caminos">
+      <div>
+        <h3>Como consultor</h3>
+        <p>Antes del conflicto.</p>
+        <ul>
+          <li>Analiza y evalúa tu situación jurídica</li>
+          <li>Recomienda el camino a seguir</li>
+          <li>Redacta contratos y documentos legales</li>
         </ul>
       </div>
-    </aside>
-
-    <div class="svc__flow">
-
-      <div class="area" data-i="0" data-area="Derecho Familiar" data-desc="La materia más humana: familia, hijos, patrimonio y estado civil.">
-        <ol class="items">
-          <li><span>01</span><h4>Divorcios</h4><p>Por consentimiento mutuo, necesario y/o incausado.</p></li>
-          <li><span>02</span><h4>Pensión alimenticia</h4><p>Reclamo, aumento y/o reducción.</p></li>
-          <li><span>03</span><h4>Guarda y custodia de menores</h4><p>Y custodia de las personas.</p></li>
-          <li><span>04</span><h4>Régimen de convivencia</h4><p>Visitas y convivencia con los hijos.</p></li>
-          <li><span>05</span><h4>Patria potestad</h4><p>Excusa y pérdida de la patria potestad.</p></li>
-          <li><span>06</span><h4>Adopción</h4><p>Trámite integral del procedimiento.</p></li>
-          <li><span>07</span><h4>Tutores y curadores</h4><p>Nombramiento y rendición de cuentas.</p></li>
-          <li><span>08</span><h4>Administración de cuentas</h4><p>De menores, incapaces y ausentes.</p></li>
-          <li><span>09</span><h4>Emancipación</h4><p>Procedimiento completo.</p></li>
-          <li><span>10</span><h4>Actas del Registro Civil</h4><p>Rectificación y/o anulación.</p></li>
-          <li><span>11</span><h4>Régimen matrimonial</h4><p>Cambio de régimen.</p></li>
-          <li><span>12</span><h4>Juicios sucesorios</h4><p>Testamentarios e intestamentarios.</p></li>
-        </ol>
+      <div>
+        <h3>Como postulante</h3>
+        <p>Dentro del conflicto.</p>
+        <ul>
+          <li>Te representa en juicio</li>
+          <li>Prepara demandas y contestaciones</li>
+          <li>Argumenta tu caso ante el tribunal</li>
+        </ul>
       </div>
-
-      <div class="area" data-i="1" data-area="Derecho Civil" data-desc="Bienes, contratos y propiedad: lo que se tiene y cómo se protege.">
-        <ol class="items">
-          <li><span>01</span><h4>Contratos</h4><p>Hipoteca, comodato, depósito, aparcería, transporte, hospedaje.</p></li>
-          <li><span>02</span><h4>Arrendamiento</h4><p>Contratos, incumplimientos y desocupación.</p></li>
-          <li><span>03</span><h4>Prescripción adquisitiva</h4><p>Usucapión de inmuebles.</p></li>
-          <li><span>04</span><h4>Reivindicación de bienes</h4><p>Recuperación de posesión y propiedad.</p></li>
-          <li><span>05</span><h4>Interdictos</h4><p>Protección de la posesión.</p></li>
-          <li><span>06</span><h4>Apeo y deslinde</h4><p>Diligencias sobre predios.</p></li>
-          <li><span>07</span><h4>Informaciones Ad Perpetuam</h4><p>Acreditación de hechos y derechos.</p></li>
-          <li><span>08</span><h4>Extinción de dominio</h4><p>Defensa del propietario.</p></li>
-          <li><span>09</span><h4>Embargos</h4><p>Inscripción y/o cancelación.</p></li>
-        </ol>
-      </div>
-
-      <div class="area" data-i="2" data-area="Derecho Mercantil" data-desc="El comercio, los adeudos y los títulos de crédito.">
-        <ol class="items">
-          <li><span>01</span><h4>Juicios ordinarios mercantiles</h4><p>Representación integral.</p></li>
-          <li><span>02</span><h4>Juicios ejecutivos mercantiles</h4><p>Cobro judicial con títulos de crédito.</p></li>
-          <li><span>03</span><h4>Cobro de pagarés</h4><p>Recuperación de adeudos documentados.</p></li>
-          <li><span>04</span><h4>Contratos mercantiles</h4><p>Elaboración, revisión y negociación.</p></li>
-          <li><span>05</span><h4>Cancelación de embargos</h4><p>Liberación de bienes.</p></li>
-        </ol>
-      </div>
-
-      <div class="area" data-i="3" data-area="Derecho Laboral" data-desc="El trabajo: derechos, despidos e indemnizaciones.">
-        <ol class="items">
-          <li><span>01</span><h4>Despido injustificado</h4><p>Demanda y reinstalación o indemnización.</p></li>
-          <li><span>02</span><h4>Riesgo de trabajo</h4><p>Indemnización por accidentes laborales.</p></li>
-          <li><span>03</span><h4>Prestaciones</h4><p>Reclamo de prestaciones no cubiertas.</p></li>
-          <li><span>04</span><h4>Asesoría patronal</h4><p>Contratos y cumplimiento de obligaciones.</p></li>
-        </ol>
-      </div>
-
-      <div class="area" data-i="4" data-area="Penal y Amparo" data-desc="La libertad y las garantías: donde más se juega.">
-        <ol class="items">
-          <li><span>01</span><h4>Asuntos penales</h4><p>Defensa en carpeta de investigación y juicio oral.</p></li>
-          <li><span>02</span><h4>Amparos</h4><p>Indirecto y directo ante la justicia federal.</p></li>
-          <li><span>03</span><h4>Asesoría a víctimas</h4><p>Representación y coadyuvancia.</p></li>
-        </ol>
-      </div>
-
     </div>
   </div>
-
-  <p class="svc__note" data-anim="fade">Cada caso se estudia de forma individual. <a href="#contacto">Solicita una valoración</a>.</p>
 </section>
 
-<!-- ─── INTERLUDIO · de los servicios a los valores ─── -->
-<section class="inter inter--big" data-chapter="" data-nav="light">
-  <p class="inter__k" data-anim="fade">Interludio</p>
-  <p class="inter__t" data-anim="split">Ninguna de esas materias se gana con técnica sola. Detrás de cada expediente hay trece principios que no se negocian.</p>
-</section>
-
-<!-- ═══════════ IV · VALORES · RECORRIDO HORIZONTAL ═══════════ -->
-<section class="vals" id="valores" data-chapter="IV · Lo que somos" data-nav="dark">
-  <div class="vals__pin" id="valsPin">
-    <div class="vals__head">
-      <div class="chapter__mark">
-        <span class="rom">IV</span>
-        <span class="rom__label">Lo que somos</span>
+<!-- ═══════════ V · LO QUE NOS SOSTIENE ═══════════ -->
+<section class="doc" id="valores">
+  <div class="doc__margen"><span class="rom">V</span></div>
+  <div class="doc__cuerpo">
+    <h2>Lo que nos sostiene</h2>
+    <dl class="declaraciones">
+      <div>
+        <dt>Misión</dt>
+        <dd>Ser la opción puntual y correcta para resolver conflictos legales ante los Tribunales de Justicia, con formación constante.</dd>
       </div>
-      <p class="vals__hint">Trece principios <i></i></p>
+      <div>
+        <dt>Visión</dt>
+        <dd>Ser el despacho con mayor confiabilidad y eficacia en la obtención de justicia: ser La Opción Jurídica por excelencia.</dd>
+      </div>
+      <div>
+        <dt>Filosofía</dt>
+        <dd>Que cada representado deje su asunto en nuestras manos, sabiendo que solicitaremos la justicia que le merece.</dd>
+      </div>
+    </dl>
+
+    <h3 class="valores__titulo">Seis principios que no se negocian</h3>
+    <dl class="valores">
+      <div><dt>Responsabilidad</dt><dd>Cumplir con el trabajo encomendado.</dd></div>
+      <div><dt>Empatía</dt><dd>Entender la situación que vives.</dd></div>
+      <div><dt>Confianza</dt><dd>Total discreción en lo que nos confíes.</dd></div>
+      <div><dt>Honestidad</dt><dd>Ética profesional y rectitud.</dd></div>
+      <div><dt>Lealtad</dt><dd>Siempre en defensa de nuestros representados.</dd></div>
+      <div><dt>Certeza</dt><dd>Siempre sabrás cómo va tu asunto.</dd></div>
+    </dl>
+    <p class="nota">Y también: solidaridad, compasión, pasión por el Derecho, servicio, justicia, verdad y conocimiento aplicado.</p>
+  </div>
+</section>
+
+<!-- ═══════════ LA PROMESA · redactada como puntos petitorios ═══════════ -->
+<section class="doc" id="promesa">
+  <div class="doc__margen"></div>
+  <div class="doc__cuerpo">
+    <h2>Si aceptamos tu asunto, nos comprometemos a lo siguiente:</h2>
+    <ol class="petitorios">
+      <li><span>Primero.—</span> Defender tus intereses de forma comprometida y profesional, con soluciones realistas, fiables y posibles.</li>
+      <li><span>Segundo.—</span> Decirte la verdad sobre tu asunto: tus opciones, los riesgos y lo que sí podemos lograr, sin prometerte lo que no depende de nosotros.</li>
+      <li><span>Tercero.—</span> Mejorar continuamente nuestro servicio y mantenernos en formación constante.</li>
+      <li><span>Cuarto.—</span> Actuar con un valor agregado: conocimiento, experiencia y enfoque multidisciplinario.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ═══════════ VI · PREGUNTAS FRECUENTES ═══════════ -->
+<section class="doc" id="preguntas">
+  <div class="doc__margen"><span class="rom">VI</span></div>
+  <div class="doc__cuerpo">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq">
+      <details>
+        <summary>¿Cuánto cuesta la primera consulta?</summary>
+        <p>Pregúntanos por WhatsApp antes de agendar. Si tomamos tu asunto, los honorarios se acuerdan contigo antes de empezar.</p>
+      </details>
+      <details>
+        <summary>¿Qué llevo a la primera consulta?</summary>
+        <p>Tu identificación y todo papel del asunto: actas, contratos, pagarés, citatorios. Si no tienes nada, ven igual y te decimos qué conseguir.</p>
+      </details>
+      <details>
+        <summary>Me despidieron. ¿Cuánto tiempo tengo para reclamar?</summary>
+        <p>Poco. La Ley Federal del Trabajo da dos meses desde el despido; después, el derecho se pierde. No dejes pasar los días.</p>
+      </details>
+      <details>
+        <summary>¿Puedo pedir pensión alimenticia si no estuvimos casados?</summary>
+        <p>Sí. La obligación de dar alimentos a los hijos no depende del matrimonio.</p>
+      </details>
+      <details>
+        <summary>¿Lo que les cuente es confidencial?</summary>
+        <p>Sí. Está protegido por el secreto profesional, aunque al final no nos contrates.</p>
+      </details>
     </div>
+  </div>
+</section>
 
-    <div class="vals__track" id="valsTrack">
-      <article class="vcard"><span class="vcard__n">01</span><h4>Responsabilidad</h4><p>Profesionales capacitados para cumplir con el trabajo encomendado por nuestros clientes.</p></article>
-      <article class="vcard"><span class="vcard__n">02</span><h4>Solidaridad</h4><p>Apoyo total e incondicional en cualquier situación que se presente, nunca negando una ayuda.</p></article>
-      <article class="vcard"><span class="vcard__n">03</span><h4>Empatía</h4><p>Ser receptivos de los sentimientos del otro para observar con cuidado la situación que vive.</p></article>
-      <article class="vcard"><span class="vcard__n">04</span><h4>Confianza</h4><p>Seguridad y total discreción en todo asunto o secreto que nos sea confesado.</p></article>
-      <article class="vcard"><span class="vcard__n">05</span><h4>Compasión</h4><p>Aliviar, remediar o evitar el sufrimiento que causa la injusticia, ejerciendo el Derecho.</p></article>
-      <article class="vcard"><span class="vcard__n">06</span><h4>Pasión por el Derecho</h4><p>El estudio constante genera el conocimiento de nuevas técnicas de defensa.</p></article>
-      <article class="vcard"><span class="vcard__n">07</span><h4>Servicio</h4><p>Atención humana, realista y solidaria, enfocada a la dignidad y necesidades del representado.</p></article>
-      <article class="vcard"><span class="vcard__n">08</span><h4>Justicia</h4><p>Estar pendientes siempre de reconocer y hacer realidad el derecho de los demás.</p></article>
-      <article class="vcard"><span class="vcard__n">09</span><h4>Honestidad</h4><p>Nuestras acciones se rigen por la ética profesional y la rectitud.</p></article>
-      <article class="vcard"><span class="vcard__n">10</span><h4>Lealtad</h4><p>Nuestros actos siempre serán en defensa de nuestros representados.</p></article>
-      <article class="vcard"><span class="vcard__n">11</span><h4>Certeza</h4><p>Nuestros representados siempre tienen conocimiento del estado de todos sus asuntos.</p></article>
-      <article class="vcard"><span class="vcard__n">12</span><h4>Verdad</h4><p>Transparencia total hacia nuestros representados.</p></article>
-      <article class="vcard vcard--end"><span class="vcard__n">13</span><h4>Conocimiento aplicado</h4><p>Aplicamos toda nuestra experiencia en la resolución de cada uno de nuestros casos.</p></article>
+<!-- ═══════════ VII · EL PRIMER PASO ═══════════ -->
+<section class="doc" id="contacto">
+  <div class="doc__margen"><span class="rom">VII</span></div>
+  <div class="doc__cuerpo">
+    <h2>Cuéntanos qué está pasando</h2>
+    <p class="intro">Al enviar se abre WhatsApp con tu mensaje ya escrito.</p>
+
+    <div class="contacto">
+      <form class="form" id="form" novalidate>
+        <div class="campo">
+          <label for="f-nombre">Nombre completo</label>
+          <input id="f-nombre" type="text" name="nombre" autocomplete="name" required>
+        </div>
+        <div class="campo">
+          <label for="f-tel">Teléfono o WhatsApp</label>
+          <input id="f-tel" type="tel" name="telefono" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <div class="campo">
+          <label for="f-materia">Materia del asunto</label>
+          <select id="f-materia" name="materia">
+            <option value="">No estoy seguro</option>
+            <option>Familiar</option><option>Civil</option><option>Mercantil</option>
+            <option>Laboral</option><option>Penal o amparo</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="f-caso">Describe brevemente tu caso</label>
+          <textarea id="f-caso" name="mensaje" rows="4" required></textarea>
+        </div>
+        <label class="chk"><input type="checkbox" name="aviso" required> <span>Acepto el <a href="#aviso">Aviso de Privacidad</a>.</span></label>
+        <button type="submit" class="btn">Enviar por WhatsApp</button>
+        <p class="form__msg" id="formMsg" role="status"></p>
+      </form>
+
+      <aside class="info">
+        <div>
+          <h3>Contacto directo</h3>
+          <p><a class="info__tel" href="tel:+526271118692">(627) 111 8692</a><br>
+             <a href="https://wa.me/526271118692" data-wa>WhatsApp</a><br>
+             <a href="mailto:contacto@opcionjuridica.mx">contacto@opcionjuridica.mx</a></p>
+        </div>
+        <div>
+          <h3>Dónde atendemos</h3>
+          <p>Hidalgo del Parral y todo el estado de Chihuahua. Atención presencial y a distancia, previa cita.</p>
+        </div>
+        <div>
+          <h3>Horario</h3>
+          <p>Lunes a viernes, de 9:00 a 18:00<br>Sábado, de 9:00 a 14:00</p>
+        </div>
+        <div>
+          <h3>Redes</h3>
+          <p class="info__redes"><a href="#">Facebook</a> <a href="#">Instagram</a></p>
+        </div>
+      </aside>
     </div>
-
-    <div class="vals__bar"><i id="valsBar"></i></div>
   </div>
-</section>
-
-<!-- ─── INTERLUDIO · de los valores a la persona ─── -->
-<section class="inter" data-chapter="" data-nav="light">
-  <p class="inter__k" data-anim="fade">Interludio</p>
-  <p class="inter__t" data-anim="split">Trece principios, dos formas de ejercerlos y una sola persona detrás de todos ellos.</p>
-</section>
-
-<!-- ═══════════ CONSULTOR / POSTULANTE · DOS CAMINOS ═══════════ -->
-<section class="duo" data-chapter="Dos caminos" data-nav="light">
-  <div class="duo__head">
-    <p class="eyebrow" data-anim="fade">Dos formas de acompañarte</p>
-    <h2 data-anim="split">Un camino se recorre antes del conflicto. El otro, dentro de él.</h2>
-  </div>
-  <div class="duo__split"><i id="duoLine"></i></div>
-  <div class="duo__cols">
-    <article data-anim="up">
-      <h3>Consultor<br><span>asesora y previene</span></h3>
-      <p>Especializado en asesorar a personas físicas o morales sobre cuestiones legales, orientando sobre cómo proceder en un asunto específico.</p>
-      <ul>
-        <li>Analiza y evalúa tu situación jurídica</li>
-        <li>Recomienda el camino a seguir</li>
-        <li>Redacta contratos y documentos legales</li>
-        <li>Te representa en negociaciones</li>
-      </ul>
-    </article>
-    <article data-anim="up" data-d=".12">
-      <h3>Postulante<br><span>representa y defiende</span></h3>
-      <p>Especializado en representar a personas físicas o morales en juicios y procedimientos, defendiendo sus intereses ante tribunales y autoridades.</p>
-      <ul>
-        <li>Te representa en juicio</li>
-        <li>Prepara demandas y contestaciones</li>
-        <li>Argumenta tu caso ante el tribunal</li>
-        <li>Negocia acuerdos y resuelve disputas</li>
-      </ul>
-    </article>
-  </div>
-</section>
-
-<!-- ═══════════ V · QUIÉN TE REPRESENTA ═══════════ -->
-<section class="rep" id="abogado" data-chapter="V · Quién te representa" data-nav="dark">
-
-  <div class="rep__grid">
-
-    <!-- Retrato anclado, se revela con una cortina de abajo hacia arriba -->
-    <div class="rep__media">
-      <span class="rep__side">Titular del despacho</span>
-      <figure class="rep__img" id="repImg">
-        <img src="img/abogado.jpg" alt="Lic. Marco Antonio Huerta Soto" onerror="this.closest('.rep__img').classList.add('is-empty')">
-      </figure>
-      <span class="rep__firma">Opción Jurídica</span>
-    </div>
-
-    <!-- El contenido desfila al lado -->
-    <div class="rep__body">
-      <div class="chapter__mark" data-anim="up">
-        <span class="rom">V</span>
-        <span class="rom__label">Quién te representa</span>
-      </div>
-
-      <h2 class="rep__name">
-        <span class="ln2"><i>Marco Antonio</i></span>
-        <span class="ln2"><i>Huerta Soto</i></span>
-      </h2>
-
-      <p class="rep__role" data-anim="up">Licenciado en Derecho · Consultor y Postulante</p>
-
-      <p class="rep__quote" data-anim="split">Consultor que previene y postulante que defiende: la misma persona te asesora antes del conflicto y te representa dentro de él.</p>
-
-      <ul class="rep__creds">
-        <li data-anim="up"><span>Cédula Profesional Estatal</span><b>14 136 SS SCS II</b></li>
-        <li data-anim="up" data-d=".08"><span>Cédula Profesional Federal</span><b>10111636</b></li>
-      </ul>
-
-      <ul class="rep__facts">
-        <li data-anim="up"><b>+10</b><span>años ejerciendo</span></li>
-        <li data-anim="up" data-d=".06"><b>05</b><span>ramas del derecho</span></li>
-        <li data-anim="up" data-d=".12"><b>100%</b><span>confidencialidad</span></li>
-      </ul>
-
-      <a href="#contacto" class="rep__cta" data-anim="up" data-d=".1">Agenda tu consulta <i></i></a>
-    </div>
-
-  </div>
-</section>
-
-<!-- ═══════════ LA PROMESA · estrategia de calidad ═══════════ -->
-<section class="quality" data-chapter="La promesa" data-nav="light">
-  <div class="quality__head">
-    <p class="eyebrow" data-anim="fade">Estrategia de calidad</p>
-    <h2 class="quality__title" data-anim="split">Si aceptamos tu asunto, esto es lo que te prometemos.</h2>
-  </div>
-  <ol class="quality__list">
-    <li><span>01</span><p>Defender tus intereses de forma comprometida y profesional, con soluciones realistas, fiables y posibles.</p></li>
-    <li><span>02</span><p>Obtener siempre resultados superiores a los esperados.</p></li>
-    <li><span>03</span><p>Propiciar la mejora continua de nuestro sistema de gestión y del servicio.</p></li>
-    <li><span>04</span><p>Actuar con un valor agregado: conocimiento, experiencia y enfoque multidisciplinario.</p></li>
-  </ol>
-</section>
-
-<!-- ═══════════ VI · EL PRIMER PASO ═══════════ -->
-<section class="contact" id="contacto" data-chapter="VI · El primer paso" data-nav="light">
-  <div class="chapter__mark" data-anim="up">
-    <span class="rom">VI</span>
-    <span class="rom__label">El primer paso</span>
-  </div>
-
-  <p class="contact__hand" data-anim="split">Hasta aquí, nuestra historia. La que sigue es la tuya.</p>
-  <h2 class="contact__title" data-anim="split">Cuéntanos qué está pasando.</h2>
-  <p class="contact__sub" data-anim="fade">Todo lo que compartas se trata con absoluta confidencialidad.</p>
-
-  <div class="contact__grid">
-    <form class="form" id="form" novalidate data-anim="up">
-      <label class="fld"><input type="text" name="nombre" required placeholder=" "><span>Nombre completo</span></label>
-      <label class="fld"><input type="tel" name="telefono" required placeholder=" "><span>Teléfono o WhatsApp</span></label>
-      <label class="fld"><input type="email" name="email" placeholder=" "><span>Correo electrónico (opcional)</span></label>
-      <label class="fld fld--sel">
-        <select name="materia">
-          <option value="">Materia del asunto</option>
-          <option>Familiar</option><option>Civil</option><option>Mercantil</option>
-          <option>Laboral</option><option>Penal / Amparo</option><option>No estoy seguro</option>
-        </select>
-      </label>
-      <label class="fld"><textarea name="mensaje" rows="3" required placeholder=" "></textarea><span>Describe brevemente tu caso</span></label>
-      <label class="chk"><input type="checkbox" required><span>Acepto el <a href="#aviso">Aviso de Privacidad</a>.</span></label>
-      <button type="submit" class="send">Enviar solicitud <i></i></button>
-      <p class="form__msg" id="formMsg"></p>
-    </form>
-
-    <aside class="info" data-anim="up" data-d=".1">
-      <div class="info__b">
-        <span>Contacto directo</span>
-        <p><a href="tel:+52TELEFONO">(627) 000 0000</a><br>
-           <a href="https://wa.me/52TELEFONO">WhatsApp</a><br>
-           <a href="mailto:contacto@opcionjuridica.mx">contacto@opcionjuridica.mx</a></p>
-      </div>
-      <div class="info__b">
-        <span>Dónde atendemos</span>
-        <p>Hidalgo del Parral y todo el estado de Chihuahua.<br>Atención presencial y a distancia, <strong>previa cita</strong>.</p>
-      </div>
-      <div class="info__b">
-        <span>Horario</span>
-        <p>Lunes a viernes · 9:00 – 18:00<br>Sábado · 9:00 – 14:00</p>
-      </div>
-      <div class="info__b">
-        <span>Redes</span>
-        <p class="info__social"><a href="#">Facebook</a><a href="#">Instagram</a></p>
-      </div>
-    </aside>
-  </div>
-</section>
-
-<!-- ═══════════ CIERRE ═══════════ -->
-<section class="outro" data-chapter="" data-nav="dark">
-  <p class="outro__q" data-anim="split">“Ser justo no es una virtud ni una opción común”</p>
-  <p class="outro__s" data-anim="fade">Opción Jurídica, tu Mejor Opción</p>
 </section>
 
 </main>
 
+<!-- ═══════════ AVISO DE PRIVACIDAD ═══════════ -->
+<section class="aviso-sec">
+  <details class="aviso" id="aviso">
+    <summary>Aviso de Privacidad</summary>
+    <div class="aviso__txt">
+      <p><b>Responsable.</b> El Lic. Marco Antonio Huerta Soto, del Despacho de Abogados Opción Jurídica, con domicilio en Hidalgo del Parral, Chihuahua, es el responsable del tratamiento de tus datos personales, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p>
+      <p><b>Qué datos recabamos.</b> Los que nos das en el formulario o por WhatsApp: nombre, teléfono, materia del asunto y la descripción de tu caso. Si en esa descripción incluyes datos sensibles (por ejemplo, sobre tu salud, tu familia o un proceso penal), al enviarlos nos autorizas a tratarlos únicamente para atender tu asunto.</p>
+      <p><b>Para qué los usamos.</b> Para contactarte, orientarte, agendar una consulta y valorar tu asunto. No los usamos para publicidad ni los vendemos.</p>
+      <p><b>Con quién los compartimos.</b> Con nadie, salvo que una autoridad competente lo requiera por ley. Este formulario no guarda tus datos en un servidor: al enviarlo se abre WhatsApp con tu mensaje, y a partir de ahí la conversación se rige también por los términos de ese servicio.</p>
+      <p><b>Tus derechos.</b> Puedes acceder a tus datos, rectificarlos, cancelarlos u oponerte a su uso, y revocar tu consentimiento, escribiendo o llamando al (627) 111 8692. Te respondemos en un máximo de 20 días hábiles. Si consideras que se vulneró tu derecho, puedes acudir ante la autoridad competente en protección de datos personales.</p>
+      <p><b>Cambios.</b> Si este aviso cambia, lo publicaremos en esta página. Última actualización: 20 de diciembre de 2026.</p>
+    </div>
+  </details>
+</section>
+
 <footer class="foot">
   <div class="foot__in">
-    <p><strong>Despacho de Abogados Opción Jurídica</strong><br>
-      Lic. Marco Antonio Huerta Soto · Consultor y Postulante<br>
-      Céd. Prof. Est. 14 136 SS SCS II · Céd. Prof. Fed. 10111636</p>
-    <nav><a href="#firma">Trayectoria</a><a href="#servicios">Servicios</a><a href="#valores">Valores</a><a href="#contacto">Contacto</a><a href="#aviso">Aviso de Privacidad</a></nav>
-  </div>
-  <div class="foot__legal">
-    <span>© <b id="anio">2026</b> Opción Jurídica</span>
-    <span>Hidalgo del Parral, Chihuahua, México</span>
+    <div class="foot__marca">
+      <img src="img/logo.png" alt="Opción Jurídica" width="480" height="442" loading="lazy">
+      <p class="foot__lema">Tu mejor opción.</p>
+    </div>
+    <div class="foot__datos">
+      <p>Despacho de Abogados Opción Jurídica<br>
+        Lic. Marco Antonio Huerta Soto, consultor y postulante<br>
+        Céd. Prof. Est. 14 136 SS SCS II. Céd. Prof. Fed. 10111636<br>
+        <a href="tel:+526271118692">Tel. (627) 111 8692</a></p>
+      <nav aria-label="Pie de página"><a href="#servicios">Servicios</a><a href="#abogado">El abogado</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a><a href="#aviso">Aviso de Privacidad</a></nav>
+    </div>
+    <p class="foot__gigante" aria-hidden="true">OPCIÓN JURÍDICA</p>
+    <p class="foot__legal">© <span id="anio">2026</span> Opción Jurídica. Hidalgo del Parral, Chihuahua, México. · Sitio web por <a class="foot__credito" href="https://geckcodex.com" target="_blank" rel="noopener">Geck Codex</a>.</p>
   </div>
 </footer>
 
-<a href="https://wa.me/52TELEFONO" class="wa" aria-label="Escríbenos por WhatsApp">
-  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-2.6-1-4.3-3.6-4.4-3.8-.1-.2-1-1.4-1-2.6 0-1.3.7-1.9 1-2.1.2-.3.5-.3.7-.3h.5c.2 0 .4-.1.7.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.6 0 1.2z"/></svg>
+<a href="https://wa.me/526271118692" class="wa" data-wa aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-2.6-1-4.3-3.6-4.4-3.8-.1-.2-1-1.4-1-2.6 0-1.3.7-1.9 1-2.1.2-.3.5-.3.7-.3h.5c.2 0 .4-.1.7.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.6 0 1.2z"/></svg>
 </a>
 
-<script defer src="script.js?v=7"></script>
+<script defer src="script.js?v=16"></script>
 </body>
 </html>
